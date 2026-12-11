@@ -1,5 +1,8 @@
 # EC503_Machine_Learning_Approaches_for_EEG_Signal_Reconstruction
 
+Repository: https://github.com/godrk/EC503-F-26-Machine_Learning_Approaches_for_EEG_Signal_Reconstruction
+
+Link to data: https://drive.google.com/drive/folders/1_AIboZ3kjy3SDBjn2QoXxOGZ97LmGWWG?usp=drive_link
 
 ## Repository Structure
 
